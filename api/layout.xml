@@ -1,0 +1,11 @@
+<doxygenlayout version="2.0">
+  <navindex>
+    <tab type="mainpage"/>
+    <tab type="user" title="Enumerations" url="@ref ThorVG"/>
+    <tab type="classlist"/>
+    <tab type="hierarchy"/>
+    <tab type="classmembers"/>
+    <tab type="user" title="Deprecated APIs" url="deprecated.html"/>
+    <tab type="user" title="Experimental APIs" url="experimental.html"/>
+  </navindex>
+</doxygenlayout>

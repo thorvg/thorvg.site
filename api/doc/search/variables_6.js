@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['max_0',['max',['../structtvg_1_1GlyphMetrics.html#a22b300c2a2926fa66c22fdcfb04c3dd7',1,'tvg::GlyphMetrics']]],
-  ['min_1',['min',['../structtvg_1_1GlyphMetrics.html#acb9e23847ba1a103e513e12be3316dc3',1,'tvg::GlyphMetrics']]]
+  ['linegap_0',['linegap',['../structtvg_1_1TextMetrics.html#ad236dacefc1a33cb29861d17c68c0ddc',1,'tvg::TextMetrics']]]
 ];

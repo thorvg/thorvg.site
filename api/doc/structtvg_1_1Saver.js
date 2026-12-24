@@ -1,7 +1,7 @@
 var structtvg_1_1Saver =
 [
-    [ "background", "structtvg_1_1Saver.html#a1cdfd33688ff2573b5d386e241e9f197", null ],
-    [ "save", "structtvg_1_1Saver.html#a1512dbdb6607a1dca5d3e22357e4163c", null ],
-    [ "save", "structtvg_1_1Saver.html#ac98053047762c479b638865b01e00444", null ],
-    [ "sync", "structtvg_1_1Saver.html#a2fdf9b2208358ea10f912b1877733778", null ]
+    [ "background", "structtvg_1_1Saver.html#a7b9bcac53555071ccb66ce70210d6970", null ],
+    [ "save", "structtvg_1_1Saver.html#a9ac25569a58f7ca63fb05c6fa9627bf1", null ],
+    [ "save", "structtvg_1_1Saver.html#aa2f34734e55fa4920c0f301b89c2352a", null ],
+    [ "sync", "structtvg_1_1Saver.html#a9c8dc91ea131193843e6dd53e3e53155", null ]
 ];

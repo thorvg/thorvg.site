@@ -1,8 +1,8 @@
 var structtvg_1_1Fill_1_1ColorStop =
 [
-    [ "a", "structtvg_1_1Fill_1_1ColorStop.html#af4007aacd75b22aee32dba9ea96082c0", null ],
-    [ "b", "structtvg_1_1Fill_1_1ColorStop.html#a4313c9563516f94387762ab05763456b", null ],
-    [ "g", "structtvg_1_1Fill_1_1ColorStop.html#a1673907d4d89d763bb7b94ec1eeb7b60", null ],
-    [ "offset", "structtvg_1_1Fill_1_1ColorStop.html#a3e60b3c561be982d7c8e23f14c01fd5b", null ],
-    [ "r", "structtvg_1_1Fill_1_1ColorStop.html#a4c5c6ceb8ed33456261fa907136e0c3a", null ]
+    [ "a", "structtvg_1_1Fill_1_1ColorStop.html#a97fc4f2b351a306b772a6b231f2870fd", null ],
+    [ "b", "structtvg_1_1Fill_1_1ColorStop.html#addbb37edda237e7859f63cdbb544e39e", null ],
+    [ "g", "structtvg_1_1Fill_1_1ColorStop.html#a3a24b9810dcef1f62e7d6c1ee3efde36", null ],
+    [ "offset", "structtvg_1_1Fill_1_1ColorStop.html#a90fa1c63a79427db6d70277ce618736d", null ],
+    [ "r", "structtvg_1_1Fill_1_1ColorStop.html#aa77a865717d981943ee611249db5d50e", null ]
 ];

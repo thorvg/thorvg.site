@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['thorvg_0',['ThorVG',['../group__ThorVG.html',1,'']]]
+  ['enumerations_0',['Enumerations',['../group__ThorVG.html',1,'']]]
 ];

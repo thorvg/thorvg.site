@@ -1,10 +1,12 @@
 var structtvg_1_1Canvas =
 [
-    [ "add", "structtvg_1_1Canvas.html#a42be6d1de138a7690f70de3ad0536585", null ],
-    [ "draw", "structtvg_1_1Canvas.html#a369e6ce47423522f8dbaa38af763daa2", null ],
-    [ "paints", "structtvg_1_1Canvas.html#aa6a957e00207e32c26d8f8291d1b4fc8", null ],
-    [ "remove", "structtvg_1_1Canvas.html#afecdf598e68a38cb6046294ec84d97bc", null ],
-    [ "sync", "structtvg_1_1Canvas.html#a2fdf9b2208358ea10f912b1877733778", null ],
-    [ "update", "structtvg_1_1Canvas.html#a1aed0584d18e15eba66ef95546dafee5", null ],
-    [ "viewport", "structtvg_1_1Canvas.html#acc371aa42e8f20b1569c7e4dfd47744b", null ]
+    [ "add", "structtvg_1_1Canvas.html#acd708fd8a29aa530f0f965a0cde46722", null ],
+    [ "dirtyRegions", "structtvg_1_1Canvas.html#aa74d4c9ea64d9ac31aaeacd1c671bb98", null ],
+    [ "dirtyRegions", "structtvg_1_1Canvas.html#a294347624f0f08b6a51079320adaec05", null ],
+    [ "draw", "structtvg_1_1Canvas.html#ad86c13e783e1ba06f9450bd84af09284", null ],
+    [ "paints", "structtvg_1_1Canvas.html#afac738bca2e2c0183cebf6afe38c1450", null ],
+    [ "remove", "structtvg_1_1Canvas.html#ae5827e92cebe553287b5cac919c101db", null ],
+    [ "sync", "structtvg_1_1Canvas.html#ad14db4842593c6744e62515b95b03c8f", null ],
+    [ "update", "structtvg_1_1Canvas.html#a9ec3ab508107bcd793162ab389746bf3", null ],
+    [ "viewport", "structtvg_1_1Canvas.html#a22dbb6638bc0029770c2df86e0b7bd3c", null ]
 ];

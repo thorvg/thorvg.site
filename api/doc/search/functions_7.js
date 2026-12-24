@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['layout_0',['layout',['../structtvg_1_1Text.html#a366b3413dec86fe67f1170db02cf2c64',1,'tvg::Text']]],
-  ['linear_1',['linear',['../structtvg_1_1LinearGradient.html#aa881eb89e14ade6a30bc41d7eb8eaf52',1,'tvg::LinearGradient::linear(float x1, float y1, float x2, float y2) noexcept'],['../structtvg_1_1LinearGradient.html#a5c77e9f6e855a595945f45a6b19ee983',1,'tvg::LinearGradient::linear(float *x1, float *y1, float *x2, float *y2) const noexcept']]],
-  ['lines_2',['lines',['../structtvg_1_1Text.html#a04182f895650637e962f0893805f7d97',1,'tvg::Text']]],
-  ['lineto_3',['lineTo',['../structtvg_1_1Shape.html#a9c28e9bbc6bd22dc62e891ffb3fa02cd',1,'tvg::Shape']]],
-  ['load_4',['load',['../structtvg_1_1Picture.html#ad5b45cb881530b720c88befd89a92b81',1,'tvg::Picture::load(const char *filename) noexcept'],['../structtvg_1_1Picture.html#ae9466fc48f7c912cda6d75835f5c09ab',1,'tvg::Picture::load(const char *data, uint32_t size, const char *mimeType, const char *rpath=nullptr, bool copy=false) noexcept'],['../structtvg_1_1Picture.html#a3a9fa2e2437f252c93d4e09115f28260',1,'tvg::Picture::load(const uint32_t *data, uint32_t w, uint32_t h, ColorSpace cs, bool copy=false) noexcept'],['../structtvg_1_1Text.html#a701f0fbc04c26cc6443576629ff14a83',1,'tvg::Text::load(const char *filename) noexcept'],['../structtvg_1_1Text.html#a1074326926ed8cee4cbfecfb714a9f67',1,'tvg::Text::load(const char *name, const char *data, uint32_t size, const char *mimeType=&quot;ttf&quot;, bool copy=false) noexcept']]]
+  ['id_0',['id',['../structtvg_1_1Accessor.html#aa2039e3eea3ced7dddae05029d2afb88',1,'tvg::Accessor']]],
+  ['init_1',['init',['../structtvg_1_1Initializer.html#ae454ebea8a4ace6a69564e738c5e8e7f',1,'tvg::Initializer']]],
+  ['intersects_2',['intersects',['../structtvg_1_1Paint.html#a10d9f3ba455fefbaa4a5d54141a596f2',1,'tvg::Paint::intersects(int32_t x, int32_t y, int32_t w=1, int32_t h=1) noexcept'],['../structtvg_1_1Paint.html#aebb2c7cc493961e4b401935a735cdb8d',1,'tvg::Paint::intersects(int32_t x, int32_t y, int32_t w, int32_t h, bool visibleOnly) noexcept']]],
+  ['italic_3',['italic',['../structtvg_1_1Text.html#aa71c0102f4774913166da16fee1a9760',1,'tvg::Text']]]
 ];

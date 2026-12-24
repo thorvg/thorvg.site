@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['wgcanvas_0',['WgCanvas',['../structtvg_1_1WgCanvas.html',1,'tvg']]]
+  ['video_0',['Video',['../structtvg_1_1Video.html',1,'tvg']]]
 ];

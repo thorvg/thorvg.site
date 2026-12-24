@@ -1,6 +1,19 @@
 var searchData=
 [
-  ['unload_0',['unload',['../structtvg_1_1Text.html#a35b246f07ca079a6231834ff8ec9eeb4',1,'tvg::Text']]],
-  ['unref_1',['unref',['../structtvg_1_1Paint.html#ab11f7f71c182c4cb1b8d74a31f6eb07a',1,'tvg::Paint']]],
-  ['update_2',['update',['../structtvg_1_1Canvas.html#a1aed0584d18e15eba66ef95546dafee5',1,'tvg::Canvas']]]
+  ['save_0',['save',['../structtvg_1_1Saver.html#aa2f34734e55fa4920c0f301b89c2352a',1,'tvg::Saver::save(Paint *paint, const char *filename, uint32_t quality=100) noexcept'],['../structtvg_1_1Saver.html#a9ac25569a58f7ca63fb05c6fa9627bf1',1,'tvg::Saver::save(Animation *animation, const char *filename, uint32_t quality=100, uint32_t fps=0) noexcept']]],
+  ['scale_1',['scale',['../structtvg_1_1Paint.html#ac14002d99ed516e481b021d35bffddbe',1,'tvg::Paint']]],
+  ['seek_2',['seek',['../structtvg_1_1Video.html#a674111f02a62643311eb8f70caf715c5',1,'tvg::Video']]],
+  ['segment_3',['segment',['../structtvg_1_1Animation.html#a4d0526c3bb25b6e3bfe8f5b93ca1ba41',1,'tvg::Animation::segment(float begin, float end) noexcept'],['../structtvg_1_1Animation.html#a91dda8ba81150857965ed13df5c3dc0a',1,'tvg::Animation::segment(float *begin, float *end=nullptr) noexcept'],['../structtvg_1_1LottieAnimation.html#ab067cf1f5a359686aebc87174cd9359e',1,'tvg::LottieAnimation::segment()']]],
+  ['set_4',['set',['../structtvg_1_1Accessor.html#ae04bcfb9fc4608904bef7c27d0130582',1,'tvg::Accessor']]],
+  ['size_5',['size',['../structtvg_1_1Picture.html#acceb2c956668835d2153b67cd45aa8cc',1,'tvg::Picture::size(float w, float h) noexcept'],['../structtvg_1_1Picture.html#a5859e877f2983241321d12a88c7d0c6f',1,'tvg::Picture::size(float *w, float *h) const noexcept'],['../structtvg_1_1Text.html#a7d1ecf3a0bce6fb0d45ad792bab210a9',1,'tvg::Text::size(float size) noexcept']]],
+  ['spacing_6',['spacing',['../structtvg_1_1Text.html#a843f184be0f53c4f1a779ca5eea35198',1,'tvg::Text']]],
+  ['spread_7',['spread',['../structtvg_1_1Fill.html#a5917ae367abf35cff83d856ffc45a0d3',1,'tvg::Fill::spread(FillSpread s) noexcept'],['../structtvg_1_1Fill.html#a8245c87c1354c6a82840eb6c4ad6df53',1,'tvg::Fill::spread() const noexcept']]],
+  ['stop_8',['stop',['../structtvg_1_1Video.html#a5910f7d4ba93f0db74973ebdf8908a15',1,'tvg::Video']]],
+  ['strokecap_9',['strokeCap',['../structtvg_1_1Shape.html#a9b8d3fa74460afae89d4a6a69b22484c',1,'tvg::Shape::strokeCap(StrokeCap cap) noexcept'],['../structtvg_1_1Shape.html#a6e51cf570d2a3d26e57052ae92c4f0c7',1,'tvg::Shape::strokeCap() const noexcept']]],
+  ['strokedash_10',['strokeDash',['../structtvg_1_1Shape.html#a8c5477a2092260bd49858a4d361474f8',1,'tvg::Shape::strokeDash(const float *dashPattern, uint32_t cnt, float offset=0.0f) noexcept'],['../structtvg_1_1Shape.html#a0ee7b3b418785034c2d20b3fcc93892e',1,'tvg::Shape::strokeDash(const float **dashPattern, float *offset=nullptr) const noexcept']]],
+  ['strokefill_11',['strokeFill',['../structtvg_1_1Shape.html#a475aeeef30c3e5568d53b03eaa649b85',1,'tvg::Shape::strokeFill(uint8_t r, uint8_t g, uint8_t b, uint8_t a=255) noexcept'],['../structtvg_1_1Shape.html#a1814468ea4becf2f10bdf0404ba49f0e',1,'tvg::Shape::strokeFill(Fill *f) noexcept'],['../structtvg_1_1Shape.html#ae558056e0c832baeceeccdbe1773e2ff',1,'tvg::Shape::strokeFill(uint8_t *r, uint8_t *g, uint8_t *b, uint8_t *a=nullptr) const noexcept'],['../structtvg_1_1Shape.html#a2168fba6ef628f3496f584ad4e8f0a43',1,'tvg::Shape::strokeFill() const noexcept']]],
+  ['strokejoin_12',['strokeJoin',['../structtvg_1_1Shape.html#a460bae17b6084f7b8c3e20eb0f75775d',1,'tvg::Shape::strokeJoin(StrokeJoin join) noexcept'],['../structtvg_1_1Shape.html#add7362befc2f314b1f7c2fe4707251c5',1,'tvg::Shape::strokeJoin() const noexcept']]],
+  ['strokemiterlimit_13',['strokeMiterlimit',['../structtvg_1_1Shape.html#a3cac8bfd90c15657e722df8b824ba7f5',1,'tvg::Shape::strokeMiterlimit(float miterlimit) noexcept'],['../structtvg_1_1Shape.html#a003dadea324108f5841d0860ce1049d1',1,'tvg::Shape::strokeMiterlimit() const noexcept']]],
+  ['strokewidth_14',['strokeWidth',['../structtvg_1_1Shape.html#a0c5deb8914d72f4e493dafd97a54632f',1,'tvg::Shape::strokeWidth(float width) noexcept'],['../structtvg_1_1Shape.html#ae967dd93207af15ce43f7a07459850ce',1,'tvg::Shape::strokeWidth() const noexcept']]],
+  ['sync_15',['sync',['../structtvg_1_1Canvas.html#ad14db4842593c6744e62515b95b03c8f',1,'tvg::Canvas::sync()'],['../structtvg_1_1Saver.html#a9c8dc91ea131193843e6dd53e3e53155',1,'tvg::Saver::sync()']]]
 ];

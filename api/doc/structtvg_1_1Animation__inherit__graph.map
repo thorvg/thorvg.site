@@ -1,0 +1,5 @@
+<map id="tvg::Animation" name="tvg::Animation">
+<area shape="rect" id="Node000001" title="The Animation class enables manipulation of animatable images." alt="" coords="24,5,141,33"/>
+<area shape="rect" id="Node000002" href="$structtvg_1_1LottieAnimation.html" title="The LottieAnimation class enables control of advanced Lottie features." alt="" coords="5,81,160,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,47,85,81,80,80,81,51"/>
+</map>

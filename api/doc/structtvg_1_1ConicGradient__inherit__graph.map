@@ -1,0 +1,5 @@
+<map id="tvg::ConicGradient" name="tvg::ConicGradient">
+<area shape="rect" id="Node000001" title="A class representing the conic gradient fill of the Shape object." alt="" coords="5,81,148,109"/>
+<area shape="rect" id="Node000002" href="$structtvg_1_1Fill.html" title="An abstract class representing the gradient fill of the Shape object." alt="" coords="42,5,111,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,47,79,81,74,80,75,51"/>
+</map>

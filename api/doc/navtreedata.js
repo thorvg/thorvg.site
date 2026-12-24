@@ -25,25 +25,26 @@
 var NAVTREE =
 [
   [ "ThorVG", "index.html", [
-    [ "Topics", "topics.html", "topics" ],
-    [ "Classes", "annotated.html", [
-      [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
-      [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
-      [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ],
-        [ "Variables", "functions_vars.html", null ]
-      ] ]
-    ] ]
+    [ "ThorVG C++ API v1.2", "index.html", null ],
+    [ "Enumerations", "group__ThorVG.html", null ],
+    [ "Class List", "annotated.html", "annotated" ],
+    [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
+    [ "Class Members", "functions.html", [
+      [ "All", "functions.html", "functions_dup" ],
+      [ "Functions", "functions_func.html", null ],
+      [ "Variables", "functions_vars.html", null ]
+    ] ],
+    [ "Deprecated APIs", "deprecated.html", null ],
+    [ "Experimental APIs", "experimental.html", null ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
 "annotated.html",
-"structtvg_1_1Text.html#a65ff342b6364f3280923e81588a3ac94"
+"structtvg_1_1Scene.html#ac8f55a3effee68896fe888ed013ad0bb"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

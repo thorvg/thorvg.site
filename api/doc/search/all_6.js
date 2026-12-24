@@ -1,9 +1,13 @@
 var searchData=
 [
-  ['g_0',['g',['../structtvg_1_1Fill_1_1ColorStop.html#a1673907d4d89d763bb7b94ec1eeb7b60',1,'tvg::Fill::ColorStop']]],
-  ['gaussianblur_1',['GaussianBlur',['../group__ThorVG.html#gga8100e9db83ed1fbb3dd595ba3bddfae5a4471a723be46b14fd252403c8db161ff',1,'tvg']]],
-  ['gen_2',['gen',['../structtvg_1_1LinearGradient.html#a4eac4751443ebe1db114544bf073388d',1,'tvg::LinearGradient::gen()'],['../structtvg_1_1RadialGradient.html#af7463af9016f8406a2edcd4819f87fa8',1,'tvg::RadialGradient::gen()'],['../structtvg_1_1Shape.html#a75f0624c3a405276b93bc1fafbe9e430',1,'tvg::Shape::gen()'],['../structtvg_1_1Picture.html#a0cdc13f34ffe16f981ecc7c5610c4fdc',1,'tvg::Picture::gen()'],['../structtvg_1_1Scene.html#a82d8cbe3afec5a12820ddc39f711e3dc',1,'tvg::Scene::gen()'],['../structtvg_1_1Text.html#aeedb1daa47fb4983773c08c7934b87df',1,'tvg::Text::gen()'],['../structtvg_1_1SwCanvas.html#a96a31b5a8f4e341027b5d443601afbb8',1,'tvg::SwCanvas::gen()'],['../structtvg_1_1GlCanvas.html#ad36a69949f3ca9d992f020f878882f33',1,'tvg::GlCanvas::gen()'],['../structtvg_1_1WgCanvas.html#a84648f4ad227fe464d6eec804e5be691',1,'tvg::WgCanvas::gen()'],['../structtvg_1_1Animation.html#ac70cae777cf128f4a293de758c706509',1,'tvg::Animation::gen()'],['../structtvg_1_1Saver.html#ad038b232fe0d8d3541f4d37b66b7c97b',1,'tvg::Saver::gen()'],['../structtvg_1_1Accessor.html#af76a1302d91a9177ef5acf9debe92252',1,'tvg::Accessor::gen()']]],
-  ['glcanvas_3',['GlCanvas',['../structtvg_1_1GlCanvas.html',1,'tvg']]],
-  ['glyphmetrics_4',['GlyphMetrics',['../structtvg_1_1GlyphMetrics.html',1,'tvg']]],
-  ['grayscale8_5',['Grayscale8',['../group__ThorVG.html#ggaa667388edaec3922b6e65a11ba879c2bab609549891a5a156c367c83755c1d811',1,'tvg']]]
+  ['failedallocation_0',['FailedAllocation',['../group__ThorVG.html#ggadd9bf381cf86a2ac31a88ac4fd1aa193abc2b4181e818f2e9b52b2bc54dd55907',1,'tvg']]],
+  ['fill_1',['Fill',['../structtvg_1_1Fill.html',1,'tvg::Fill'],['../group__ThorVG.html#gga21b7caf22f306c2e62ace8fd116627b6adb3e3f51c9107e26c9bccf9a188ce2ed',1,'Filltvg']]],
+  ['fill_2',['fill',['../structtvg_1_1Shape.html#a77a52a4d61c669ab47992fcdfe7ca441',1,'tvg::Shape::fill(uint8_t r, uint8_t g, uint8_t b, uint8_t a=255) noexcept'],['../structtvg_1_1Shape.html#ab03674ad898a1b9cbe9badcfbf3f1ebb',1,'tvg::Shape::fill(Fill *f) noexcept'],['../structtvg_1_1Shape.html#a291ffb86d365b283c276bca11e30ba44',1,'tvg::Shape::fill() const noexcept'],['../structtvg_1_1Shape.html#ad2c127cea5bda5fa6ee27f6563bf0584',1,'tvg::Shape::fill(uint8_t *r, uint8_t *g, uint8_t *b, uint8_t *a=nullptr) const noexcept'],['../structtvg_1_1Text.html#aff472340c57bead3b73dd3e1580bbff4',1,'tvg::Text::fill(uint8_t r, uint8_t g, uint8_t b) noexcept'],['../structtvg_1_1Text.html#a1f50ef07367af8bdb0da56399c201d4a',1,'tvg::Text::fill(Fill *f) noexcept']]],
+  ['fillrule_3',['FillRule',['../group__ThorVG.html#ga1619219916f9f24dded7e69033a801da',1,'tvg']]],
+  ['fillrule_4',['fillRule',['../structtvg_1_1Shape.html#abab98f76c8931b14814a2942605dcd02',1,'tvg::Shape::fillRule(FillRule r) noexcept'],['../structtvg_1_1Shape.html#af588ac21bd5aa97ddede1c4d208b2868',1,'tvg::Shape::fillRule() const noexcept']]],
+  ['fillspread_5',['FillSpread',['../group__ThorVG.html#ga848c4b725694a972d91b6d54729cb287',1,'tvg']]],
+  ['filter_6',['filter',['../structtvg_1_1Picture.html#ad0b05925931bf4e984073e7061239767',1,'tvg::Picture']]],
+  ['filtermethod_7',['FilterMethod',['../group__ThorVG.html#ga267bf1823876e88cff3494db6be768be',1,'tvg']]],
+  ['font_8',['font',['../structtvg_1_1Text.html#aeeef0e0466b1599d8214380cc35be238',1,'tvg::Text']]],
+  ['frame_9',['frame',['../structtvg_1_1Animation.html#a0e95baf2565e19b29bc5abb40d9a5320',1,'tvg::Animation']]]
 ];

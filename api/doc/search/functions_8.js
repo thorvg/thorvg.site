@@ -1,6 +1,10 @@
 var searchData=
 [
-  ['mask_0',['mask',['../structtvg_1_1Paint.html#a4adbadf65f72bd6b61c1099f4037f2c6',1,'tvg::Paint::mask(Paint *target, MaskMethod method) noexcept'],['../structtvg_1_1Paint.html#af31461093a9d02b693fef26706da7a40',1,'tvg::Paint::mask(const Paint **target) const noexcept']]],
-  ['metrics_1',['metrics',['../structtvg_1_1Text.html#a65ff342b6364f3280923e81588a3ac94',1,'tvg::Text::metrics(TextMetrics &amp;metrics) const noexcept'],['../structtvg_1_1Text.html#aee12a456e8388684bbef834baae3f55c',1,'tvg::Text::metrics(const char *ch, GlyphMetrics &amp;metrics, const char **next=nullptr) const noexcept']]],
-  ['moveto_2',['moveTo',['../structtvg_1_1Shape.html#a59f97aaa973af7c58081690433286461',1,'tvg::Shape']]]
+  ['layout_0',['layout',['../structtvg_1_1Text.html#a470c266e61455f0cf615484040acf73e',1,'tvg::Text']]],
+  ['length_1',['length',['../structtvg_1_1Text.html#af02d490bf2d3a1dab8d5aa9723872542',1,'tvg::Text']]],
+  ['linear_2',['linear',['../structtvg_1_1LinearGradient.html#a8bd67dd979e1cadcbead71d9646029be',1,'tvg::LinearGradient::linear(float x1, float y1, float x2, float y2) noexcept'],['../structtvg_1_1LinearGradient.html#a0a9f9c25d52ea4c012a780f37ad366af',1,'tvg::LinearGradient::linear(float *x1, float *y1, float *x2, float *y2) const noexcept']]],
+  ['lines_3',['lines',['../structtvg_1_1Text.html#a23afb37a174e1582a39f8cc4f610b7af',1,'tvg::Text']]],
+  ['lineto_4',['lineTo',['../structtvg_1_1Shape.html#a227f92c7187351cec016a29b221abdc6',1,'tvg::Shape']]],
+  ['load_5',['load',['../structtvg_1_1Picture.html#aff5886456a8243f69d4f4e0e572cb001',1,'tvg::Picture::load(const char *filename) noexcept'],['../structtvg_1_1Picture.html#ae5baa84fc9e3b19afff4fdf40f2d3e32',1,'tvg::Picture::load(const char *data, uint32_t size, const char *mimeType, const char *rpath=nullptr, bool copy=false) noexcept'],['../structtvg_1_1Picture.html#a6a43e229907cce0ea7eefde84f3cd94c',1,'tvg::Picture::load(const uint32_t *data, uint32_t w, uint32_t h, ColorSpace cs, bool copy=false) noexcept'],['../structtvg_1_1Picture.html#aa5a8de4587d4915b0000d217f125072c',1,'tvg::Picture::load(const uint32_t *data, uint32_t stride, uint32_t w, uint32_t h, ColorSpace cs, bool userOwned=false) noexcept'],['../structtvg_1_1Text.html#acd52d671bc02451e5ecf0ff7ef098262',1,'tvg::Text::load(const char *filename) noexcept'],['../structtvg_1_1Text.html#aaa0cbe06e75e8cfa75f4df39516d7d8c',1,'tvg::Text::load(const char *name, const char *data, uint32_t size, const char *mimeType=&quot;ttf&quot;, bool copy=false) noexcept']]],
+  ['loop_6',['loop',['../structtvg_1_1Video.html#a1d915e540f4c2d881646b2179c9c8273',1,'tvg::Video::loop(bool on) noexcept'],['../structtvg_1_1Video.html#aac2b2a35728045362be5cd39aa81902d',1,'tvg::Video::loop() noexcept']]]
 ];

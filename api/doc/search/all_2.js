@@ -1,18 +1,12 @@
 var searchData=
 [
-  ['canvas_0',['Canvas',['../structtvg_1_1Canvas.html',1,'tvg']]],
-  ['character_1',['Character',['../group__ThorVG.html#gga0054d22afce4b608176d82816cb485daa76a40e4f974fd895a0a2598c1cee28b4',1,'tvg']]],
-  ['clear_2',['Clear',['../group__ThorVG.html#gga8100e9db83ed1fbb3dd595ba3bddfae5adc30bc0c7914db5918da4263fce93ad2',1,'tvg']]],
-  ['clip_3',['clip',['../structtvg_1_1Paint.html#a88cdc85cf7bc59271f52ef007e11fad2',1,'tvg::Paint::clip(Shape *clipper) noexcept'],['../structtvg_1_1Paint.html#ade16fadf72414799e4db771fc6d17b2e',1,'tvg::Paint::clip() const noexcept']]],
-  ['close_4',['close',['../structtvg_1_1Shape.html#a2765987a2641ac1db76d5c64f00da697',1,'tvg::Shape::close()'],['../group__ThorVG.html#ggad208db4bb7f23bc68dd7bfdc5e85465dad3d2e617335f08df83599665eef8a418',1,'Closetvg']]],
-  ['color_5',['Color',['../group__ThorVG.html#gga4dd2f3776540c10b565e0446aa8e9e02acb5feb1b7314637725a2e73bdc9f7295',1,'tvg']]],
-  ['colorburn_6',['ColorBurn',['../group__ThorVG.html#gga4dd2f3776540c10b565e0446aa8e9e02aa061fdf49738be2999f722b45661e825',1,'tvg']]],
-  ['colordodge_7',['ColorDodge',['../group__ThorVG.html#gga4dd2f3776540c10b565e0446aa8e9e02aee9ea3fbc70cb0f07c7ec4c48712d900',1,'tvg']]],
-  ['colorspace_8',['ColorSpace',['../group__ThorVG.html#gaa667388edaec3922b6e65a11ba879c2b',1,'tvg']]],
-  ['colorstop_9',['ColorStop',['../structtvg_1_1Fill_1_1ColorStop.html',1,'tvg::Fill']]],
-  ['colorstops_10',['colorstops',['../structtvg_1_1Fill.html#addbc9de36b4427639f3cc1dceeccb734',1,'tvg::Fill::colorStops(const ColorStop **colorStops) const noexcept'],['../structtvg_1_1Fill.html#a92717fc84a7d5df56e42e3bc863fce1a',1,'tvg::Fill::colorStops(const ColorStop *colorStops, uint32_t cnt) noexcept']]],
-  ['composition_11',['Composition',['../group__ThorVG.html#gga4dd2f3776540c10b565e0446aa8e9e02a53eff24a355b7ae55f0aa2bef39bb24c',1,'tvg']]],
-  ['context_12',['Context',['../structtvg_1_1WgCanvas_1_1Context.html',1,'tvg::WgCanvas']]],
-  ['cubicto_13',['cubicto',['../group__ThorVG.html#ggad208db4bb7f23bc68dd7bfdc5e85465dac8cd9cd16086764627079ed21bfc4e29',1,'CubicTotvg'],['../structtvg_1_1Shape.html#a7b71316176172fa052373bdb7c9efd29',1,'tvg::Shape::cubicTo()']]],
-  ['curframe_14',['curFrame',['../structtvg_1_1Animation.html#a45585afc7e6dbab9fb2d5295b67c45ee',1,'tvg::Animation']]]
+  ['b_0',['b',['../structtvg_1_1Fill_1_1ColorStop.html#addbb37edda237e7859f63cdbb544e39e',1,'tvg::Fill::ColorStop']]],
+  ['background_1',['background',['../structtvg_1_1Saver.html#a7b9bcac53555071ccb66ce70210d6970',1,'tvg::Saver']]],
+  ['bearing_2',['bearing',['../structtvg_1_1GlyphMetrics.html#ac0a162ed86e50712bbea9c51cf3cec00',1,'tvg::GlyphMetrics']]],
+  ['bevel_3',['Bevel',['../group__ThorVG.html#gga55746af4fc7a900edc3d3cd6e1d69c59a1b9ae4ca6d43fc984af318046e1e7bb5',1,'tvg']]],
+  ['bilinear_4',['Bilinear',['../group__ThorVG.html#gga267bf1823876e88cff3494db6be768beaaf17c98bbd83c27d6426d2ff3fa81d7f',1,'tvg']]],
+  ['blend_5',['blend',['../structtvg_1_1Paint.html#ac8f55a3effee68896fe888ed013ad0bb',1,'tvg::Paint']]],
+  ['blendmethod_6',['BlendMethod',['../group__ThorVG.html#gad53cfa64e8ede6bbb847624e0169c54f',1,'tvg']]],
+  ['bounds_7',['bounds',['../structtvg_1_1Paint.html#ad91ec665606debf77b049728cdb88b41',1,'tvg::Paint::bounds(Point *pt4) noexcept'],['../structtvg_1_1Paint.html#af0a160e59b358e857eb2d7a3b8182f94',1,'tvg::Paint::bounds(float *x, float *y, float *w, float *h) noexcept']]],
+  ['butt_8',['Butt',['../group__ThorVG.html#gga1e0edac880ccbe2c5507508f2d812201ab2635ed1075287dea1eb1598a90df1fe',1,'tvg']]]
 ];

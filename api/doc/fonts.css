@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300&family=Source+Code+Pro&display=swap');
+
+html:root {
+    --font-family-normal: Poppins, sans-serif;
+    --font-family-title: var(--font-family-normal);
+    --font-family-nav: Poppins, "Lucida Grande", Geneva, Helvetica, Arial, sans-serif;
+    --font-family-monospace: "Source Code Pro", monospace;
+}
+
+body, table, div, p, dl {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 18px;
+}
+
+p.reference, p.definition {
+    font-weight: 400;
+}
+
+.title {
+    font-size: 130%;
+    font-weight: bold;
+    line-height: 28px;
+}
+
+.title, .sm-dox a {
+    letter-spacing: 0.8px;
+}
+
+.textblock > h1, h2.groupheader {
+    font-size: 120%;
+    font-weight: bold;
+}
+
+h2.memtitle {
+    font-family: var(--font-family-title);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.permalink {
+    font-size: 65%;
+}
+
+.overload, .params .paramdir, .tparams .paramdir {
+    font-size: 12px;
+}
+
+#nav-tree .label, ul.page-outline div.item {
+    font-size: 12px;
+    font-weight: 300;
+}
+
+#nav-path ul {
+    font-size: 11px;
+}
+
+#nav-path li.navelem {
+    font-size: 10px;
+}
+
+.SRPage .SREntry {
+    font-size: 8pt;
+}
+
+.memname {
+    font-size: 14px;
+}
+
+.memItemLeft, .memItemRight, .memTemplItemLeft, .memTemplItemRight,
+.memItemLeft a, .mdescRight .el, .memdoc .el, td.mlabels-left .memname {
+    font: 300 14px/18px var(--font-family-monospace);
+}
+
+.memItemRight a, .memTemplItemRight a {
+    font-weight: bold;
+}
+
+code {
+    font-family: var(--font-family-monospace);
+}
+
+pre.fragment {
+    font-size: 105%;
+}
+
+div.line {
+    font-size: 13px;
+    line-height: 1.8em;
+}
+
+#side-nav #top {
+    padding: 8px 12px;
+}
+
+#nav-path ul:empty {
+    display: none;
+}
+
+#nav-sync,
+#nav-tree-contents > ul > li > .item {
+    display: none;
+}
